@@ -1,0 +1,7 @@
+Model,Stage,Train Time (s),PR-AUC,ROC-AUC,Precision,Recall,F1-Score,Brier-Score,Threshold
+Logistic Regression (Baseline),Baseline,1.69,0.1463,0.6927,0.1178,0.6421,0.1991,0.2199,0.5
+Logistic Regression (Tuned),Tuned,39.6,0.147,0.6936,0.1551,0.4517,0.2309,0.2198,0.5981
+Random Forest (Baseline),Baseline,2.55,0.2251,0.7579,0.5758,0.0182,0.0353,0.0578,0.5
+Random Forest (Tuned),Tuned,174.44,0.248,0.7854,0.2591,0.4201,0.3206,0.0691,0.3391
+XGBoost (Baseline),Baseline,1.07,0.2277,0.7591,0.1911,0.5455,0.2831,0.1358,0.5
+XGBoost (Tuned),Tuned,67.97,0.2503,0.7867,0.2569,0.4373,0.3237,0.1479,0.6331
