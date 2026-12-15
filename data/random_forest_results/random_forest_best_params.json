@@ -1,0 +1,8 @@
+{
+    "model__class_weight": "balanced_subsample",
+    "model__max_depth": 30,
+    "model__max_features": 0.5,
+    "model__min_samples_leaf": 8,
+    "model__min_samples_split": 4,
+    "model__n_estimators": 292
+}
