@@ -1,0 +1,16 @@
+Feature,Mean |SHAP|
+purchase_month,0.5517353
+estimated_delivery_days,0.4130263
+customer_state_SP,0.31629685
+total_freight,0.17233613
+customer_state_MG,0.12860714
+avg_shipping_limit_days,0.113581106
+total_items,0.08349926
+customer_state_RJ,0.07864538
+seller_state_SP,0.07255203
+avg_product_width_cm,0.06719393
+customer_state_PR,0.059968986
+avg_product_weight_g,0.052833468
+avg_product_height_cm,0.045169484
+payment_value,0.04013456
+total_price,0.040050454
